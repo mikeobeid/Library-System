@@ -1,0 +1,70 @@
+/* General Background */
+.anchor-pane {
+    -fx-background-color: #f4f4f9; /* Light background */
+    -fx-padding: 20; /* Padding around the edges */
+}
+
+/* Title Label */
+.label {
+    -fx-font-family: "Segoe UI", sans-serif; /* Modern font */
+    -fx-text-fill: #333333; /* Dark text */
+    -fx-font-size: 14px; /* Default label size */
+}
+
+.label[style*="-fx-font-size: 18px;"] {
+    -fx-font-size: 18px; /* Larger font size for titles */
+    -fx-font-weight: bold; /* Bold title */
+    -fx-text-fill: #3f51b5; /* Primary blue color */
+}
+
+/* TextField Styles */
+.text-field {
+    -fx-background-color: #ffffff; /* White background */
+    -fx-border-color: #c0c0c0; /* Light gray border */
+    -fx-border-radius: 5px; /* Rounded corners */
+    -fx-padding: 5px; /* Inner padding */
+    -fx-font-size: 14px;
+    -fx-font-family: "Segoe UI", sans-serif; /* Modern font */
+}
+
+.text-field:focused {
+    -fx-border-color: #3f51b5; /* Blue border when focused */
+    -fx-background-color: #fefefe; /* Slightly lighter background when focused */
+}
+
+/* Button Styles */
+.button {
+    -fx-background-color: #3f51b5; /* Primary blue background */
+    -fx-text-fill: #ffffff; /* White text */
+    -fx-font-size: 14px;
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-border-radius: 5px; /* Rounded corners */
+    -fx-padding: 5px 15px; /* Padding inside the button */
+    -fx-cursor: hand; /* Pointer cursor on hover */
+}
+
+.button:hover {
+    -fx-background-color: #303f9f; /* Darker blue when hovered */
+}
+
+.button:pressed {
+    -fx-background-color: #1e88e5; /* Lighter blue when pressed */
+}
+
+/* Error Label */
+#errorLabel {
+    -fx-font-size: 12px;
+    -fx-text-fill: #e53935; /* Red for errors */
+    -fx-font-weight: bold; /* Bold text for emphasis */
+    -fx-padding: 5px;
+}
+
+/* Tooltip Styling for TextFields (Optional) */
+.text-field .tooltip {
+    -fx-background-color: #3f51b5; /* Blue background for tooltips */
+    -fx-text-fill: #ffffff; /* White text */
+    -fx-font-size: 12px;
+    -fx-padding: 5px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}

@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# IntelliJ IDEA
+.idea/workspace.xml
+*.iml
+
+# Build output
+**/out/
+
+# Duplicate assignment archive (source lives in Client/ and Server/)
+G20_Assignment3/
+G20_Assignment3.RAR
+G20_Assignment3.vpp

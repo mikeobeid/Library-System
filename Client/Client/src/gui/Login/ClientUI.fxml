@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefWidth="600" prefHeight="600" xmlns="http://javafx.com/javafx/8.0.171"
+            xmlns:fx="http://javafx.com/fxml/1" fx:controller="client.Controllers.ClientController">
+    <!-- Title -->
+    <Label layoutX="200" layoutY="10" text="Client Application" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+    <!-- Connection Section -->
+    <VBox layoutX="50" layoutY="50" spacing="10">
+        <Label text="Connection Settings" style="-fx-font-size: 16px;"/>
+        <HBox spacing="10">
+            <TextField fx:id="ipField" prefWidth="200" promptText="Enter Server IP"/>
+            <TextField fx:id="Port" prefWidth="120" promptText="Enter Port Number"/>
+        </HBox>
+        <HBox spacing="10">
+            <!--                <Button fx:id="connectButton" text="Connect" onAction="#connectToServer"/>-->
+            <!--                <Button fx:id="disconnectButton" text="Disconnect" onAction="#disconnectFromServer" disable="true"/>-->
+        </HBox>
+    </VBox>
+
+    <!-- Login Section -->
+    <VBox layoutX="50" layoutY="150" spacing="10">
+        <Label text="Login" style="-fx-font-size: 16px;"/>
+        <TextField fx:id="usernameField" prefWidth="300" promptText="Enter Username"/>
+        <PasswordField fx:id="passwordField" prefWidth="300" promptText="Enter Password"/>
+        <HBox spacing="10">
+            <Button text="Login as Member" onAction="#loginAsMember"/>
+            <Button text="Login as Librarian" onAction="#loginAsLibrarian"/>
+        </HBox>
+        <Label fx:id="errorLabel" textFill="red" visible="false"/>
+    </VBox>
+
+
+    <!-- Logs Section -->
+    <VBox layoutX="50" layoutY="450" spacing="10">
+        <Label text="Logs/Output" style="-fx-font-size: 16px;"/>
+        <TextArea fx:id="textArea" prefWidth="500" prefHeight="100" editable="false" wrapText="true"
+                  style="-fx-font-family: 'Courier New'; -fx-font-size: 12;"/>
+    </VBox>
+
+</AnchorPane>

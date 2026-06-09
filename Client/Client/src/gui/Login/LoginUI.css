@@ -1,0 +1,127 @@
+
+/* General Background */
+.anchor-pane {
+    -fx-background-image: url("login.jpg");
+    -fx-background-size: cover; /* Scale the image to cover the entire AnchorPane */
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+    -fx-background-color: #f4f4f9; /* Light background */
+    -fx-padding: 20; /* Padding around the edges */
+    -fx-font-family: "Segoe UI", sans-serif; /* Modern font */
+}
+
+
+/* Centered Login Box */
+.login-box {
+    -fx-background-color: rgba(255, 255, 255, 0.8); /* White background with 80% opacity */
+    -fx-padding: 30; /* Padding inside the box */
+    -fx-spacing: 15; /* Space between elements */
+    -fx-alignment: center;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 0, 0); /* Subtle shadow */
+}
+
+/* Title Styling */
+.login-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333;
+}
+
+/* Instruction Text */
+.login-instruction {
+    -fx-font-size: 12px;
+    -fx-text-fill: #666;
+}
+
+/* Title Label */
+.label {
+    -fx-text-fill: #333333; /* Dark text */
+    -fx-font-size: 14px; /* Default font size */
+}
+
+.label[style*="-fx-font-size: 18px;"] {
+    -fx-font-size: 20px; /* Larger font size for titles */
+    -fx-font-weight: bold; /* Bold title */
+    -fx-text-fill: #3f51b5; /* Primary blue color */
+}
+
+/* Subtext Label */
+.label[layoutY="110"] {
+    -fx-font-size: 12px;
+    -fx-text-fill: #757575; /* Subtle gray for informational text */
+    -fx-font-style: italic;
+}
+
+/* TextField Styles */
+.text-field, .password-field {
+    -fx-background-color: #ffffff; /* White background */
+    -fx-border-color: #c0c0c0; /* Light gray border */
+    -fx-border-radius: 5px; /* Rounded corners */
+    -fx-padding: 5px; /* Inner padding */
+    -fx-font-size: 14px;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #3f51b5; /* Blue border when focused */
+    -fx-background-color: #fefefe; /* Slightly lighter background when focused */
+}
+
+/* Button Styles */
+.button {
+    -fx-background-color: #3f51b5; /* Primary blue background */
+    -fx-text-fill: #ffffff; /* White text */
+    -fx-font-size: 14px;
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-border-radius: 5px; /* Rounded corners */
+    -fx-padding: 5px 15px; /* Padding inside the button */
+    -fx-cursor: hand; /* Pointer cursor on hover */
+}
+
+.button:hover {
+    -fx-background-color: #303f9f; /* Darker blue when hovered */
+}
+
+.button:pressed {
+    -fx-background-color: #1e88e5; /* Lighter blue when pressed */
+}
+
+/* Error Label */
+#errorLabel {
+    -fx-font-size: 12px;
+    -fx-text-fill: #e53935; /* Red for errors */
+    -fx-font-weight: bold; /* Bold text for emphasis */
+    -fx-padding: 5px;
+    -fx-wrap-text: true; /* Wrap long error messages */
+}
+
+/* Tooltip Styling for TextFields (Optional) */
+.text-field .tooltip, .password-field .tooltip {
+    -fx-background-color: #3f51b5; /* Blue background for tooltips */
+    -fx-text-fill: #ffffff; /* White text */
+    -fx-font-size: 12px;
+    -fx-padding: 5px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}
+/* TableView Styling */
+.table-view {
+    -fx-background-color: #f5f5f5; /* Light gray for background */
+    -fx-border-color: #cccccc; /* Subtle gray border */
+    -fx-border-radius: 4;
+}
+
+/* TableView Header */
+.table-view .column-header {
+    -fx-background-color: #eaeaea; /* Light gray for headers */
+    -fx-text-fill: #333333; /* Dark gray text */
+    -fx-font-weight: bold;
+}
+
+
+/* Alternating Row Colors */
+.table-view .row-cell:odd {
+    -fx-background-color: #f9f9f9; /* Very light gray for alternating rows */
+}

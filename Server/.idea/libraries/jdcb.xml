@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="jdcb">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Server/out/artifacts/jdcb/jdcb.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

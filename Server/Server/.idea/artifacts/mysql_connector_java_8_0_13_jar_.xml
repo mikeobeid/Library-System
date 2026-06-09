@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="mysql-connector-java-8_0_13_jar_">
+    <output-path>$PROJECT_DIR$/out/artifacts/mysql_connector_java_8_0_13_jar_</output-path>
+    <root id="archive" name="mysql-connector-java-8_0_13_jar_.jar">
+      <element id="extracted-dir" path="$PROJECT_DIR$/jdcb/lib/mysql-connector-java-8.0.13.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>

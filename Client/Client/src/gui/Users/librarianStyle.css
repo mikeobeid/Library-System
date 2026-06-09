@@ -1,0 +1,213 @@
+/* General Background */
+.anchor-pane {
+    -fx-background-image: url("librarian.jpg");
+    -fx-background-size: cover; /* Scale the image to cover the entire AnchorPane */
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+    -fx-background-color: #f4f4f9; /* Light background */
+    -fx-padding: 20; /* Padding around the edges */
+    -fx-font-family: "Segoe UI", sans-serif; /* Modern font */
+}
+
+/* Label Styles */
+#librarianNameLabelTitle,
+.label {
+    -fx-background-color: linear-gradient(to bottom, #f7f7f7, #dcdcdc); /* Softer gradient background */
+    -fx-text-fill: #333333; /* Dark gray text for a kinder appearance */
+    -fx-font-weight: 500; /* Medium weight for a more elegant look */
+    -fx-font-size: 14px; /* Slightly smaller font size for subtlety */
+    -fx-padding: 8px 12px; /* Reduced padding for a neater appearance */
+    -fx-border-radius: 6px; /* Slightly less rounded corners */
+    -fx-background-radius: 6px; /* Matching rounded corners */
+    -fx-border-color: #bdbdbd; /* Softer border color */
+    -fx-border-width: 1px; /* Thin border */
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.1), 8, 0.5, 0, 2); /* Softer shadow */
+    -fx-alignment: center; /* Center-align the text */
+     -fx-text-overrun: ellipsis;
+
+}
+
+/* General TextField and PasswordField Styles */
+.text-field{
+    -fx-background-color: rgba(255, 255, 255, 0.8); /* Slightly transparent white background */
+    -fx-text-fill: black; /* Black text for readability */
+    -fx-border-color: #cccccc; /* Light grey border */
+    -fx-border-width: 1px; /* Thin border */
+    -fx-background-radius: 5px; /* Rounded corners for the background */
+    -fx-border-radius: 5px; /* Rounded corners for the border */
+    -fx-padding: 5px; /* Padding inside the field */
+}
+
+
+
+/* ComboBox Styling */
+.combo-box {
+    -fx-background-color: #ecf0f1;
+    -fx-border-color: #bdc3c7;
+    -fx-border-radius: 5px;
+    -fx-padding: 8px;
+    -fx-font-size: 14px;
+}
+
+/* Dropdown List Styling */
+.combo-box-popup .list-cell {
+    -fx-alignment: TOP-LEFT; /* Align items to the top-left */
+ }
+
+/* TabPane Styles */
+.tab-pane {
+    -fx-background-color: transparent;  /* Light transparent background for the selected tab */
+    -fx-border-width: 0;
+    -fx-border-color: transparent;
+    -fx-background-color: transparent;
+    -fx-tab-min-width: 120px; /* Minimum tab width */
+    -fx-tab-max-width: 150px;
+    -fx-tab-min-height: 40px; /* Tab height */
+    -fx-tab-close-button-visible: false; /* Hide close buttons on tabs */
+}
+
+/* Pane inside Librarian Info Tab */
+#librarianInfoPane,
+#dataManagePane,
+#managePane,
+#registerPane {
+    -fx-background-color: rgba(255, 255, 255, 0.7); /* Solid white background */
+    -fx-border-color: rgba(0, 0, 0, 0.2); /* Optional border for the pane */
+    -fx-padding: 20px; /* Padding inside the pane */
+}
+
+.tab {
+    -fx-background-color: rgba(255, 255, 255, 0.8); /* Light transparent background for the selected tab */
+
+    -fx-background-color: #e7e7f0; /* Light gray for inactive tabs */
+    -fx-text-fill: #4a4a4a; /* Dark gray text for inactive tabs */
+    -fx-font-weight: bold;
+}
+
+.tab:selected {
+    -fx-background-color: rgba(255, 255, 255, 0.8); /* Light transparent background for the selected tab */
+
+    -fx-background-color: #3f51b5; /* Blue for active tab */
+    -fx-text-fill: #ffffff; /* White text for active tab */
+}
+/* TableView Base Style */
+.table-view {
+    -fx-background-color: #f9f9f9; /* Light background for the table */
+    -fx-border-color: #cccccc; /* Subtle border around the table */
+    -fx-border-width: 1px;
+    -fx-border-radius: 5px;
+    -fx-padding: 5px;
+    -fx-background-radius: 5px;
+}
+
+/* Table Header */
+.table-view .column-header-background {
+    -fx-background-color: linear-gradient(to bottom, #e0e0e0, #d6d6d6); /* Subtle gradient for headers */
+    -fx-border-color: #bcbcbc; /* Border for header */
+    -fx-border-width: 0 0 1px 0; /* Bottom border for separation */
+}
+
+.table-view .column-header {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px; /* Slightly larger font size for headers */
+    -fx-text-fill: #333333; /* Dark text color */
+}
+
+.table-row-cell {
+    -fx-background-color: transparent, #ffffff; /* Alternating row colors */
+    -fx-background-insets: 0, 0 0 1 0; /* Subtle separation between rows */
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #fcfcfc; /* Slightly darker alternate row */
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #b3d9ff; /* Highlighted row background */
+    -fx-text-fill: #000000; /* Highlighted row text color */
+}
+
+/* Global Text Style */
+.label, .button{
+    -fx-font-family: "Segoe UI", sans-serif; /* Use a modern font */
+    -fx-font-size: 14px; /* Standard font size */
+    -fx-text-fill: #333333; /* Dark grey text color */
+    -fx-background-color: transparent; /* Remove background color */
+    -fx-border-color: transparent; /* Remove borders */
+    -fx-padding: 5px; /* Add some padding for text fields and buttons */
+    -fx-focus-color: transparent; /* Remove focus ring color */
+    -fx-faint-focus-color: transparent; /* Remove faint focus ring */
+}
+
+/* Button Styles */
+.button {
+    -fx-background-color: #3f51b5; /* Primary blue background */
+    -fx-text-fill: #ffffff; /* White text */
+    -fx-font-size: 14px;
+    -fx-border-radius: 5px; /* Rounded corners */
+    -fx-padding: 5px 15px; /* Padding for button text */
+}
+
+.button:hover {
+    -fx-background-color: #303f9f; /* Darker blue on hover */
+}
+
+.button:pressed {
+    -fx-background-color: #1e88e5; /* Lighter blue when pressed */
+}
+
+/* Date Pickers Styles */
+.date-picker {
+    -fx-background-color: #ecf0f1;
+    -fx-border-color: #bdc3c7;
+    -fx-border-radius: 5px;
+    -fx-padding: 5px;
+    -fx-font-size: 14px;
+}
+
+.date-picker:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 2px;
+}
+
+/* Logout Button Styles */
+.logout-button {
+    -fx-background-color: #e53935; /* Red background */
+    -fx-text-fill: #ffffff; /* White text */
+    -fx-font-size: 14px;
+    -fx-border-radius: 5px; /* Rounded corners */
+    -fx-padding: 5px 10px; /* Padding for button text */
+}
+
+.logout-button:hover {
+    -fx-background-color: #d32f2f; /* Darker red on hover */
+}
+
+.logout-button:pressed {
+    -fx-background-color: #c62828; /* Even darker red when pressed */
+}
+
+/* TextArea Styles */
+.output-area {
+    -fx-background-color: #f9f9f9; /* Light gray background */
+    -fx-border-color: #c0c0c0; /* Light gray border */
+    -fx-border-radius: 5px; /* Rounded corners */
+    -fx-padding: 10px;
+    -fx-font-size: 14px;
+    -fx-font-family: "Courier New", monospace; /* Monospaced font for logs */
+    -fx-wrap-text: true;
+}
+
+.output-area:focused {
+    -fx-border-color: #3f51b5; /* Blue border when focused */
+}
+/* Add this to your CSS file (e.g., clientStyle.css) */
+.chart {
+    -fx-background-color: #f0f0f0;  /* Light grey background */
+    -fx-border-color: #ccc;         /* Light border color */
+    -fx-border-width: 1;            /* Border width */
+}
+
+.chart-plot-background {
+    -fx-background-color: #ffffff;  /* White background for the plot area */
+}

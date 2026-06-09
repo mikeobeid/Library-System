@@ -1,0 +1,70 @@
+/* Background */
+.background {
+    -fx-background-color: #f4f4f9;
+}
+
+/* Header */
+.header {
+    -fx-font-family: "Arial";
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333;
+}
+
+/* Section Header */
+.section-header {
+    -fx-font-family: "Arial";
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #555;
+}
+
+/* Input fields */
+.input {
+    -fx-padding: 10;
+    -fx-font-size: 14px;
+    -fx-border-color: #bbb;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-background-color: #fff;
+}
+
+/* Buttons */
+.action-button {
+    -fx-font-size: 14px;
+    -fx-font-family: "Arial";
+    -fx-padding: 10 15;
+    -fx-background-color: #4caf50;
+    -fx-text-fill: white;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+
+.action-button:hover {
+    -fx-background-color: #45a049;
+}
+
+/* Logout Button */
+.logout-button {
+    -fx-font-size: 14px;
+    -fx-font-family: "Arial";
+    -fx-padding: 10 15;
+    -fx-background-color: #f44336;
+    -fx-text-fill: white;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+
+.logout-button:hover {
+    -fx-background-color: #d32f2f;
+}
+
+/* Output Area */
+.output-area {
+    -fx-padding: 10;
+    -fx-font-family: "Courier New";
+    -fx-font-size: 14px;
+    -fx-background-color: #f9f9f9;
+    -fx-border-color: #ddd;
+    -fx-border-radius: 5;
+}

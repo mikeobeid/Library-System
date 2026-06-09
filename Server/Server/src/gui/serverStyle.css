@@ -1,0 +1,133 @@
+/* General Styling */
+* {
+    -fx-padding: 10;
+    -fx-font-family: "Roboto", sans-serif;
+    -fx-font-size: 16px;
+    -fx-text-fill: #333;
+}
+
+AnchorPane {
+    -fx-background-color: #f4f4f4;
+}
+
+/* Title Styling */
+Label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #444;
+}
+
+Label[style="-fx-font-size: 100px; -fx-font-weight: bold;"] {
+    -fx-font-size: 36px;
+    -fx-text-fill: #2c3e50;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 4, 0, 2, 2);
+}
+
+/* TextArea Styling */
+TextArea {
+    -fx-border-color: #dcdcdc;
+    -fx-border-radius: 5;
+    -fx-background-color: #ffffff;
+    -fx-border-width: 1.5;
+    -fx-padding: 10;
+    -fx-text-fill: #444;
+    -fx-control-inner-background: #fafafa;
+    -fx-font-family: "Courier New", monospace;
+    -fx-font-size: 14px;
+}
+
+/* Circle (Status Indicator) Styling */
+Circle {
+    -fx-stroke: rgba(0, 0, 0, 0.1);
+    -fx-stroke-width: 1.5;
+}
+
+Circle#statusIndicator {
+    -fx-fill: #e74c3c; /* Default to red for "not connected" */
+}
+
+/* Buttons Styling */
+Button {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-border-width: 0;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 4, 0, 2, 2);
+}
+
+Button:hover {
+    -fx-background-color: #2980b9;
+}
+
+Button:pressed {
+    -fx-background-color: #1c6691;
+    -fx-effect: none;
+}
+
+#exitButton {
+    -fx-background-color: #e74c3c;
+}
+
+#exitButton:hover {
+    -fx-background-color: #c0392b;
+}
+
+#exitButton:pressed {
+    -fx-background-color: #962d22;
+}
+
+#startCon {
+    -fx-background-color: #2ecc71;
+}
+
+#startCon:hover {
+    -fx-background-color: #27ae60;
+}
+
+#startCon:pressed {
+    -fx-background-color: #1e8a49;
+}
+
+#stopCon {
+    -fx-background-color: #f39c12;
+}
+
+#stopCon:hover {
+    -fx-background-color: #e67e22;
+}
+
+#stopCon:pressed {
+    -fx-background-color: #d35400;
+}
+
+/* TextField Styling */
+TextField {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #dcdcdc;
+    -fx-border-radius: 5;
+    -fx-padding: 5 10;
+    -fx-font-size: 14px;
+    -fx-text-fill: #555;
+}
+
+TextField:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 2;
+}
+
+/* VBox Styling */
+VBox {
+    -fx-background-color: #ffffff;
+    -fx-border-radius: 5;
+    -fx-border-color: #dcdcdc;
+    -fx-padding: 15;
+    -fx-spacing: 10;
+}
+
+/* HBox Styling */
+HBox {
+    -fx-spacing: 10;
+    -fx-alignment: center-left;
+}

@@ -1,0 +1,16 @@
+#on-time {
+    -fx-bar-fill: green; /* Green for On Time */
+}
+
+#one-to-three {
+    -fx-bar-fill: yellow; /* Yellow for 1-3 Days Late */
+}
+
+#four-to-seven {
+    -fx-bar-fill: orange; /* Orange for 4-7 Days Late */
+}
+
+#eight-plus {
+    -fx-bar-fill: red; /* Red for 8+ Days Late */
+}
+

@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.LineChart?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+
+<AnchorPane prefHeight="1100.0" prefWidth="1100.0" styleClass="anchor-pane" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="client.Controllers.LibrarianController">
+    <stylesheets>
+        <URL value="@librarianStyle.css" />
+    </stylesheets>
+    <!-- Header -->
+    <!--    <Label layoutX="474.0" layoutY="20.0" styleClass="header" text="Librarian Dashboard" />-->
+
+    <!-- Main Tab Pane -->
+    <TabPane layoutX="31.0" layoutY="-5.0" prefHeight="900.0" prefWidth="1090.0" tabClosingPolicy="UNAVAILABLE">
+        <!-- Tab 1: Subscriber Info -->
+        <Tab text="Librarian Info">
+            <AnchorPane prefHeight="900.0" prefWidth="1090.0">
+                <Pane fx:id="librarianInfoPane" layoutX="14.0" layoutY="40.0" prefHeight="237.0" prefWidth="602.0">
+                    <!-- Title -->
+                    <Label layoutX="25.0" layoutY="17.0" style="-fx-font-size: 18px;" text="Librarian Info" />
+
+                    <!-- Subscriber Details Section -->
+                    <Label layoutX="22.0" layoutY="65.0" text="Librarian ID:" />
+                    <Label fx:id="librarianIdLabel" layoutX="122.0" layoutY="65.0" text="N/A" />
+
+                    <Label layoutX="22.0" layoutY="95.0" text="Name:" />
+                    <Label fx:id="librarianNameLabel" layoutX="122.0" layoutY="95.0" text="N/A" />
+
+                    <Label layoutX="22.0" layoutY="125.0" text="Phone:" />
+                    <Label fx:id="librarianPhoneLabel" layoutX="122.0" layoutY="125.0" text="N/A" />
+
+                    <Label layoutX="22.0" layoutY="155.0" text="Email:" />
+                    <Label fx:id="librarianEmailLabel" layoutX="122.0" layoutY="155.0" text="N/A" />
+
+                    <!-- Update Section -->
+                    <Label layoutX="267.0" layoutY="72.0" text="New Phone:" />
+                    <TextField fx:id="phoneField" layoutX="367.0" layoutY="73.0" prefWidth="200" promptText="Enter New Phone" />
+
+                    <Label layoutX="266.0" layoutY="110.0" text="New Email:" />
+                    <TextField fx:id="emailField" layoutX="367.0" layoutY="109.0" prefWidth="200" promptText="Enter New Email" />
+
+                    <Button fx:id="updateLibrarianButton" layoutX="367.0" layoutY="146.0" onAction="#updateLibrarian" text="Update Info" />
+                    <Label layoutX="275.0" layoutY="17.0" style="-fx-font-size: 18px;" text="Update Info" />
+                    <Button fx:id="showNotifications" layoutX="367.0" layoutY="183.0" onAction="#showNotifications" text="Show Notifications" />
+                    <Label layoutX="258.0" layoutY="183.0" text="Notifications 🔔" />
+                    <Button fx:id="clearNotifications" layoutX="512.0" layoutY="183.0" onAction="#clearNotifications" prefHeight="30.0" prefWidth="69.0" text="Clear" />
+                </Pane>
+            </AnchorPane>
+        </Tab>
+
+        <!-- Subscriber Management Tab -->
+        <Tab text="Date Manage">
+            <AnchorPane prefHeight="900.0" prefWidth="1090.0">
+                <TableView fx:id="historyTableView" layoutX="2" layoutY="300" prefHeight="244.0" prefWidth="972.0">
+                    <columns>
+                        <TableColumn fx:id="bookIdColumn" prefWidth="67.13531494140625" text="Book ID" />
+                        <TableColumn fx:id="borrowDateColumn" prefWidth="130.18527221679688" text="Borrow Date" />
+                        <TableColumn fx:id="dueDateColumn" prefWidth="119.31472778320312" text="Due Date" />
+                        <TableColumn fx:id="returnDateColumn" prefWidth="143.51467895507812" text="Return Date" />
+                        <TableColumn fx:id="notesColumn" prefWidth="501.5368347167969" text="Notes" />
+                    </columns>
+                </TableView>
+                <TableView fx:id="subscriberTableView" layoutX="2.0" layoutY="300.0" prefHeight="244.0" prefWidth="974.0">
+                    <columns>
+                        <TableColumn fx:id="idColumn" prefWidth="50.0" text="ID" />
+                        <TableColumn fx:id="nameColumn" prefWidth="212.75568771362305" text="Name" />
+                        <TableColumn fx:id="phoneColumn" prefWidth="158.19622802734375" text="Phone" />
+                        <TableColumn fx:id="emailColumn" prefWidth="265.6699523925781" text="Email" />
+                        <TableColumn fx:id="cardNumberColumn" prefWidth="125.53680419921875" text="Card Number" />
+                        <TableColumn fx:id="statusColumn" prefWidth="151.463134765625" text="Status" />
+                    </columns>
+                </TableView>
+                <Pane fx:id="dataManagePane" layoutX="15.0" layoutY="40.0" prefHeight="237.0" prefWidth="602.0">
+                    <Label layoutX="27.0" styleClass="section-header" text="Manage Members" />
+                    <HBox layoutX="26.0" layoutY="40.0" spacing="10">
+                        <TextField fx:id="cardNumberS" prefHeight="30.0" prefWidth="128.0" promptText="Scan Card Number" styleClass="input" />
+                        <TextField fx:id="BookIDSub" prefHeight="30.0" prefWidth="98.0" promptText="Book ID" styleClass="input" />
+                    </HBox>
+                    <HBox layoutX="35.0" layoutY="100.0" spacing="20" />
+
+                    <!-- Label for Return Date -->
+                    <Label layoutX="50.0" layoutY="155.0" text="Select Return Date:" />
+
+                    <!-- DatePicker for Return Date -->
+                    <DatePicker fx:id="returnDatePicker" editable="false" layoutX="178.0" layoutY="145.0" prefWidth="150.0" />
+
+                    <!-- Label for Extend Date -->
+                    <Label layoutX="49.0" layoutY="107.0" text="Select Extend Date:" />
+
+                    <!-- DatePicker for Extend Date -->
+                    <DatePicker fx:id="extendDatePicker" editable="false" layoutX="178.0" layoutY="97.0" prefWidth="150.0" />
+                    <!-- Button to Update Dates -->
+                    <Button fx:id="ViewBorrowHistory" layoutX="416.0" layoutY="41.0" onAction="#viewHistory" styleClass="action-button" text="View User History " />
+                    <Button fx:id="updateDatesButton" layoutX="346.0" layoutY="107.0" onAction="#extendPeriod" text="Update Extend Date" />
+                    <Button fx:id="updateReturnButton" layoutX="346.0" layoutY="153.0" onAction="#returnBook" styleClass="action-button" text="Update Return Date" />
+                    <Button fx:id="viewSubscribersButton" layoutX="268.0" layoutY="41.0" onAction="#viewSubscribers" styleClass="action-button" text="View All Members" />
+                </Pane>
+            </AnchorPane>
+        </Tab>
+
+        <!-- Book Management Tab -->
+        <Tab text="Book Management">
+            <AnchorPane prefHeight="900.0" prefWidth="1090.0">
+
+                <HBox layoutX="20" layoutY="60" spacing="10" />
+                <HBox layoutX="20.0" layoutY="120.0" prefHeight="45.0" prefWidth="358.0" spacing="20" />
+                <TableView fx:id="bookTableView" layoutX="13.0" layoutY="284.0" prefHeight="304.0" prefWidth="1070.0">
+                    <columns>
+                        <TableColumn fx:id="idBookColumn" prefWidth="100" text="Book ID" />
+                        <TableColumn fx:id="titleColumn" prefWidth="200" text="Title" />
+                        <TableColumn fx:id="authorColumn" prefWidth="172.186767578125" text="Author" />
+                        <TableColumn fx:id="subjectColumn" prefWidth="150.18673706054688" text="Subject" />
+                        <TableColumn fx:id="availabilityColumn" prefWidth="118.67572021484375" text="Availability" />
+                        <TableColumn fx:id="copiesColumn" prefWidth="85.1787109375" text="Copies" />
+                        <TableColumn fx:id="locationColumn" prefWidth="93.8212890625" text="Location" />
+                        <TableColumn fx:id="returnColumn" prefWidth="138.15032958984375" text="Return Date" />
+                    </columns>
+                </TableView>
+                <Pane fx:id="managePane" layoutX="15.0" layoutY="40.0" prefHeight="237.0" prefWidth="602.0">
+                    <TextField fx:id="cardNumber" layoutX="21.0" layoutY="45.0" prefHeight="27.0" prefWidth="124.0" promptText="Scan Card Number" styleClass="input" />
+                    <TextField fx:id="bookIdField" layoutX="157.0" layoutY="45.0" prefHeight="27.0" prefWidth="96.0" promptText="Enter Book ID" styleClass="input" />
+                    <Label layoutX="21.0" layoutY="9.0" styleClass="section-header" text="Manage Books" />
+
+                    <!-- Borrowing Days ComboBox -->
+                    <Label layoutX="281.0" layoutY="93.0" styleClass="input-label" text="Days to Borrow:" />
+                    <ComboBox fx:id="borrowingDaysComboBox" layoutX="393.0" layoutY="86.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="43.0" prefWidth="116.0" styleClass="input" />
+                    <Button fx:id="viewBooksButton" layoutX="21.0" layoutY="94.0" onAction="#viewBooks" prefHeight="28.0" prefWidth="118.0" styleClass="action-button" text="View All Books" />
+                    <Button fx:id="borrowBook" layoutX="157.0" layoutY="94.0" onAction="#borrowBook" prefHeight="28.0" prefWidth="115.0" styleClass="action-button" text="Borrow Book" />
+               <TextField fx:id="notesFeild" layoutX="91.0" layoutY="162.0" prefHeight="26.0" prefWidth="179.0" promptText="Enter Notes Here" styleClass="input" />
+               <Label layoutX="17.0" layoutY="162.0" styleClass="input-label" text="Add notes:" />
+               <Button fx:id="SendNote" layoutX="278.0" layoutY="162.0" onAction="#sendNote" prefHeight="26.0" prefWidth="104.0" styleClass="action-button" text="Send Notes" />
+                </Pane>
+            </AnchorPane>
+        </Tab>
+
+        <Tab text="Register Member">
+            <AnchorPane prefHeight="900.0" prefWidth="1090.0">
+                <HBox layoutX="370.0" layoutY="71.0" spacing="10" />
+                <Pane fx:id="registerPane" layoutX="15.0" layoutY="40.0" prefHeight="237.0" prefWidth="602.0">
+                    <Label layoutX="20.0" layoutY="4.0" prefHeight="30.0" prefWidth="119.0" styleClass="section-header" text="Register Member" />
+                    <TextField fx:id="memFirstName" layoutX="19.0" layoutY="42.0" promptText="First Name" styleClass="input" />
+                    <TextField fx:id="memLastName" layoutX="19.0" layoutY="83.0" promptText="Last Name" styleClass="input" />
+                    <TextField fx:id="memPhoneNumber" layoutX="19.0" layoutY="129.0" promptText="Phone Number" styleClass="input" />
+                    <TextField fx:id="memEmail" layoutX="19.0" layoutY="175.0" promptText="Email" styleClass="input" />
+                    <Label layoutX="212.0" layoutY="7.0" prefHeight="30.0" prefWidth="160.0" styleClass="section-header" text="Username And Password" />
+                    <TextField fx:id="memUsername" layoutX="213.0" layoutY="42.0" promptText="Username" styleClass="input" />
+                    <TextField fx:id="memPassword" layoutX="213.0" layoutY="83.0" promptText="password" styleClass="input" />
+                    <Button fx:id="addMember" layoutX="213.0" layoutY="129.0" onAction="#addMember" styleClass="action-button" text="Add  Member" />
+                    <Button fx:id="clearButton" layoutX="214" layoutY="175" onAction="#clearFields" text="Clear Fields" />
+
+                </Pane>
+            </AnchorPane>
+        </Tab>
+
+        <Tab fx:id="reportsTab" text="Reports">
+            <AnchorPane prefHeight="800.0" prefWidth="1100.0">
+                <!-- Using LineChart instead of BarChart -->
+                <BarChart fx:id="loanReportChart" layoutX="1.0" layoutY="-2.0" prefHeight="708.0" prefWidth="1093.0" title="Loan Times Report">
+                    <xAxis>
+                        <CategoryAxis label="Book Title" prefHeight="135.0" prefWidth="1002.0" fx:id="xAxis" />
+                    </xAxis>
+                    <yAxis>
+                        <NumberAxis fx:id="yAxis" label="Loan Count" />
+                    </yAxis>
+                </BarChart>
+                <LineChart fx:id="subscriberChart" layoutX="1.0" layoutY="-2.0" prefHeight="708.0" prefWidth="1093.0" title="Subscriber Status Over the Month">
+                    <xAxis>
+                        <CategoryAxis label="Day of the Month" fx:id="xAxisS" />
+                    </xAxis>
+                    <yAxis>
+                        <NumberAxis fx:id="yAxisS" label="Number of Subscribers" />
+                    </yAxis>
+                </LineChart>
+                <Button fx:id="generateLoanReport" layoutX="817.0" layoutY="748.0" onAction="#generateLoanReport" prefHeight="51.0" prefWidth="196.0" text="Generate Loan Report" />
+                <Button fx:id="generateSubReport" layoutX="599.0" layoutY="748.0" onAction="#generateSubReport" prefHeight="51.0" prefWidth="205.0" text="Generate Subscribers Report" />
+            </AnchorPane>
+        </Tab>
+
+    </TabPane>
+    <TextArea fx:id="outputArea" editable="false" layoutX="650.0" layoutY="80.0" prefHeight="237.0" prefWidth="472.0" styleClass="output-area" wrapText="true" />
+    <Label fx:id="librarianNameLabelTitle" layoutX="480.0" layoutY="44.0" prefWidth="250.0" text="N/A" />
+    <Button fx:id="logoutButton" layoutX="1052.0" layoutY="790.0" onAction="#logout" prefHeight="50.0" prefWidth="72.0" styleClass="logout-button" text="Log Out" />
+   <Label layoutX="823.0" layoutY="71.0" prefHeight="30.0" prefWidth="145.0" text="Notification Center" />
+</AnchorPane>

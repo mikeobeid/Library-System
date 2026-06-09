@@ -1,0 +1,45 @@
+/* Style for the lines in the chart */
+.chart-series-line.series0 {
+    -fx-stroke: green; /* Green for Active Subscribers */
+    -fx-stroke-width: 2px; /* Line thickness */
+}
+
+.chart-series-line.series1 {
+    -fx-stroke: red; /* Red for Frozen Subscribers */
+    -fx-stroke-width: 2px; /* Line thickness */
+}
+
+/* Style for the points on the chart */
+.default-color0.chart-line-symbol {
+    -fx-background-color: green; /* Green for Active points */
+    -fx-background-radius: 5px; /* Rounded points */
+}
+
+.default-color1.chart-line-symbol {
+    -fx-background-color: red; /* Red for Frozen points */
+    -fx-background-radius: 5px; /* Rounded points */
+}
+
+/* Chart gridlines styling */
+.chart-horizontal-grid-lines,
+.chart-vertical-grid-lines {
+    -fx-stroke: lightgray; /* Light gray for gridlines */
+}
+
+/* Chart axis styling */
+.axis {
+    -fx-tick-label-fill: black; /* Black for axis labels */
+    -fx-font-size: 12px; /* Font size for axis labels */
+}
+
+.axis-label {
+    -fx-text-fill: black; /* Black for axis titles */
+    -fx-font-size: 14px; /* Larger font for axis titles */
+}
+
+/* Chart title styling */
+.chart-title {
+    -fx-text-fill: black; /* Black for the title */
+    -fx-font-size: 16px; /* Font size for the title */
+    -fx-font-weight: bold; /* Bold title */
+}

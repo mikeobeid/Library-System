@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+
+<AnchorPane prefHeight="1100.0" prefWidth="1100.0" styleClass="anchor-pane" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="client.Controllers.MemberController">
+    <stylesheets>
+        <URL value="@memberStyle.css" />
+    </stylesheets>
+    <Label fx:id="memberNameLabelTitle" layoutX="480.0" layoutY="50.0" prefWidth="250.0" text="N/A" />
+    <!-- Main Content: TabPane -->
+    <TabPane layoutX="7.0" prefHeight="900.0" prefWidth="1090.0" tabClosingPolicy="UNAVAILABLE">
+        <!-- Tab 1: Subscriber Info -->
+        <Tab text="Subscriber Info">
+            <AnchorPane prefHeight="900.0" prefWidth="1127.0">
+                <TableView fx:id="historyTableView" layoutX="12.0" layoutY="280.0" prefHeight="331.0" prefWidth="752.0">
+                    <columns>
+                        <TableColumn fx:id="bookIdColumn" prefWidth="67.13531494140625" text="Book ID" />
+                        <TableColumn fx:id="borrowDateColumn" prefWidth="98.52745819091797" text="Borrow Date" />
+                        <TableColumn fx:id="dueDateColumn" prefWidth="98.13111877441406" text="Due Date" />
+                        <TableColumn fx:id="returnDateColumn" prefWidth="94.368896484375" text="Return Date" />
+                        <TableColumn fx:id="notesColumn" prefWidth="386.5260009765625" text="Notes" />
+                    </columns>
+                </TableView>
+                <Pane fx:id="subPane" layoutX="17.0" layoutY="40.0" prefHeight="231.0"
+                      prefWidth="583.0"> <!-- Update Section -->
+                    <Label layoutX="260.0" layoutY="18.0" text="New Phone:"/>
+                    <TextField fx:id="phoneField" layoutX="360.0" layoutY="18.0" prefWidth="200"
+                               promptText="Enter New Phone"/>
+
+                    <Label layoutX="260.0" layoutY="58.0" text="New Email:"/>
+                    <TextField fx:id="emailField" layoutX="360.0" layoutY="58.0" prefWidth="200"
+                               promptText="Enter New Email"/>
+                    <!-- Subscriber Details Section -->
+                    <Label layoutX="25.0" layoutY="4.0" text="Card Number :"/>
+
+                    <Label layoutX="25.0" layoutY="32.0" text="Subscriber ID:"/>
+
+                    <Label layoutX="25.0" layoutY="62.0" text="Name:"/>
+
+                    <Label layoutX="25.0" layoutY="92.0" text="Phone:"/>
+
+                    <Label layoutX="25.0" layoutY="122.0" text="Email:"/>
+                    <Label fx:id="cardNumberField" layoutX="120.0" layoutY="7.0" text="N/A"/>
+                    <Label fx:id="subscriberIdLabel" layoutX="120.0" layoutY="34.0" text="N/A"/>
+                    <Label fx:id="subscriberNameLabel" layoutX="90.0" layoutY="64.0" text="N/A"/>
+                    <Label fx:id="subscriberPhoneLabel" layoutX="90.0" layoutY="94.0" text="N/A"/>
+                    <Label fx:id="subscriberEmailLabel" layoutX="90.0" layoutY="124.0" text="N/A"/>
+                    <Button fx:id="updateSubscriberButton" layoutX="360.0" layoutY="100.0" onAction="#updateSubscriber"
+                            text="Update Info"/>
+                    <!-- View History Button -->
+                    <Button fx:id="historyButton" layoutX="25.0" layoutY="191.0" onAction="#viewHistory"
+                            text="View My Borrowing History"/>
+                    <Button fx:id="showNotifications" layoutX="367.0" layoutY="191.0" onAction="#showNotifications" text="Show Notifications" />
+                    <Label layoutX="258.0" layoutY="191.0" text="Notifications 🔔" />
+                    <Button fx:id="clearNotifications" layoutX="512.0" layoutY="191.0" onAction="#clearNotifications" prefHeight="30.0" prefWidth="69.0" text="Clear" />
+                </Pane>
+            </AnchorPane>
+        </Tab>
+
+        <!-- Tab 2: Search -->
+        <Tab text="Search">
+            <AnchorPane prefHeight="900.0" prefWidth="1090.0">
+                <TableView fx:id="bookTableView" layoutX="13.0" layoutY="297.0" prefHeight="235.0" prefWidth="1200.0">
+                    <columns>
+                        <TableColumn fx:id="idBookColumn" prefWidth="100" text="Book ID" />
+                        <TableColumn fx:id="titleColumn" prefWidth="196.99698638916016" text="Title" />
+                        <TableColumn fx:id="authorColumn" prefWidth="153.00302124023438" text="Author" />
+                        <TableColumn fx:id="subjectColumn" prefWidth="150" text="Subject" />
+                        <TableColumn fx:id="availabilityColumn" prefWidth="100" text="Availability" />
+                        <TableColumn fx:id="copiesColumn" prefWidth="100" text="Copies" />
+                        <TableColumn fx:id="locationColumn" prefWidth="150" text="Location" />
+                        <TableColumn fx:id="returnColumn" prefWidth="130" text="Return Date" />
+                    </columns>
+                </TableView>
+                <Pane fx:id = "searchPane" layoutX="17.0" layoutY="40.0" prefHeight="231.0"
+                      prefWidth="583.0"><!-- Search Section -->
+                    <Label layoutX="6.0" layoutY="32.0" text="Search Book By:"/>
+                    <TextField fx:id="nameSearchField" layoutX="135.0" layoutY="32.0" prefWidth="100"
+                               promptText="Book Name"/>
+                    <TextField fx:id="subjectSearchField" layoutX="254.0" layoutY="32.0" prefWidth="100"
+                               promptText="Book Subject"/>
+                    <TextField fx:id="anyTextSearchField" layoutX="135.0" layoutY="75.0" prefWidth="100"
+                               promptText="Any other text"/>
+                    <!-- Search Button -->
+                    <Button fx:id="searchButton" layoutX="254.0" layoutY="75.0" onAction="#searchBooks" text="Search"/>
+                    <!-- View All Books Button -->
+                    <Button fx:id="viewAllBooksButton" layoutX="54.0" layoutY="164.0" onAction="#viewAllBooks"
+                            text="View All Books"/>
+                </Pane>
+
+            </AnchorPane>
+        </Tab>
+
+        <!-- Tab 3: Reserve -->
+        <Tab text="Book Manage">
+            <AnchorPane prefHeight="900.0" prefWidth="1090.0">
+                <Pane fx:id = "reservePane" layoutX="17.0" layoutY="40.0" prefHeight="231.0"
+                      prefWidth="583.0"><!-- Reserve Section -->
+                    <!-- Title -->
+                <Label layoutX="57.0" layoutY="17.0" style="-fx-font-size: 18px;" text="Reserve Books" />
+
+                <!-- Book ID Section -->
+                <Label layoutX="50" layoutY="70" text="Book ID:" />
+                <TextField fx:id="bookIdField" layoutX="136.0" layoutY="73.0" prefWidth="200" promptText="Enter Book ID" />
+
+                <!-- Reserve Book Button -->
+                <Button fx:id="reserveButton" layoutX="350.0" layoutY="74.0" onAction="#reserveBook" text="Reserve Book" />
+                <!-- View History Button -->
+
+                <!-- View All Books Button -->
+                <Button fx:id="viewAllBooksButtonReserve" layoutX="48.0" layoutY="122.0" onAction="#viewAllBooks" text="View All Books" />
+
+                <!-- Return Book Button -->
+                <Button fx:id="extendPeriod" layoutX="178.0" layoutY="122.0" onAction="#extendPeriod" text="Extend Period" />
+                <!-- Borrowing Days ComboBox -->
+                <Label layoutX="311.0" layoutY="128.0" styleClass="input-label" text="Days to extend:" />
+                <ComboBox fx:id="extendingDaysComboBox" layoutX="410.0" layoutY="120.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity"
+                          minWidth="-Infinity" prefHeight="46.0" prefWidth="105.0" styleClass="input" />
+                </Pane>
+                <TableView fx:id="bookTableViewReserve" layoutX="13.0" layoutY="297.0" prefHeight="235.0" prefWidth="1200">
+                    <columns>
+                        <TableColumn fx:id="idBookColumnReserve" prefWidth="100" text="Book ID" />
+                        <TableColumn fx:id="titleColumnReserve" prefWidth="200" text="Title" />
+                        <TableColumn fx:id="authorColumnReserve" prefWidth="150" text="Author" />
+                        <TableColumn fx:id="subjectColumnReserve" prefWidth="150" text="Subject" />
+                        <TableColumn fx:id="availabilityColumnReserve" prefWidth="100" text="Availability" />
+                        <TableColumn fx:id="copiesColumnReserve" prefWidth="100" text="Copies" />
+                        <TableColumn fx:id="locationColumnReserve" prefWidth="150" text="Location" />
+                        <TableColumn fx:id="returnColumnReserve" prefWidth="130" text="Return Date" />
+                    </columns>
+                </TableView>
+            </AnchorPane>
+        </Tab>
+    </TabPane>
+    <!-- Footer -->
+    <TextArea fx:id="outputArea" editable="false" layoutX="630.0" layoutY="87.0" prefHeight="237.0" prefWidth="472.0" styleClass="output-area" wrapText="true" />
+    <Label layoutX="805.0" layoutY="78.0" prefHeight="30.0" prefWidth="145.0" text="Notification Center" />
+    <Button fx:id="logoutButton" layoutX="1001.0" layoutY="700.0" onAction="#logout" prefHeight="50.0" prefWidth="72.0" styleClass="logout-button" text="Log Out" />
+</AnchorPane>
